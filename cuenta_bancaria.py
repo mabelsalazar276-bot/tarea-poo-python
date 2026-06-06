@@ -1,12 +1,9 @@
 class CuentaBancaria:
-    """Clase que representa una cuenta bancaria del mundo real."""
-
     def __init__(self, titular: str, numero_cuenta: str, saldo_inicial: float):
         # Tres atributos requeridos
         self.titular = titular
         self.numero_cuenta = numero_cuenta
         self.saldo = saldo_inicial
-
     # Método 1: Depositar dinero
     def depositar(self, monto: float) -> None:
         if monto > 0:
@@ -14,15 +11,12 @@ class CuentaBancaria:
             print(f"Depósito exitoso de ${monto:.2f} realizado por {self.titular}.")
         else:
             print("El monto a depositar debe ser mayor a cero.")
-
     # Método 2: Mostrar el estado actual de la cuenta
     def mostrar_informacion(self) -> None:
         print(f"\n--- Información de la Cuenta ---")
         print(f"Titular: {self.titular}")
         print(f"Nímero de Cuenta: {self.numero_cuenta}")
         print(f"Saldo Actual: ${self.saldo:.2f}")
-
-
 # --- Ejecución y verificación del programa ---
 if __name__ == "__main__":
     print("Iniciando simulación bancaria...")
